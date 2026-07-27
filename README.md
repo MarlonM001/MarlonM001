@@ -21,11 +21,15 @@ Actualmente estudiando y practicando desarrollo de software, explorando el mundo
 - 🏍️ 🏊 En mi tiempo libre me gusta salir en moto y nadar
 - 🎯 Mi meta: crear mi propia página web de ventas y lograr independencia económica con ella
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=40&animation=fadeIn" width="100%"/>
+
 ## 🛠️ Tecnologías
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=js,ts,python,go,html,css,nestjs,astro" alt="Skills" />
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=40&animation=fadeIn" width="100%"/>
 
 ## 📌 Proyectos destacados
 
@@ -38,6 +42,8 @@ Actualmente estudiando y practicando desarrollo de software, explorando el mundo
 | [💼 Portafolio_Marlon](https://github.com/MarlonM001/Portafolio_Marlon) | Sitio web personal de portafolio | HTML |
 | [🚗 Lavaautos](https://github.com/MarlonM001/Lavaautos) | Proyecto de gestión para lavado de autos | JavaScript |
 | [💧 Motobombas](https://github.com/MarlonM001/Motobombas) | Proyecto de catálogo/gestión | CSS |
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=40&animation=fadeIn" width="100%"/>
 
 ## 📸 Galería de proyectos
 
