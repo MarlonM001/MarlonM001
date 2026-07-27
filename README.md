@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=¡Hola,%20soy%20Marlon!%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="400"/>
+
+# ¡Hola, soy Marlon! 👋
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=El+c%C3%B3digo+es+mi+herramienta%3B+la+innovaci%C3%B3n%2C+mi+objetivo." alt="Typing SVG" />
 
@@ -28,14 +30,22 @@ Desarrollador en formación explorando el desarrollo **full-stack** a través de
 | [🚗 Lavaautos](https://github.com/MarlonM001/Lavaautos) | Proyecto de gestión para lavado de autos | JavaScript |
 | [💧 Motobombas](https://github.com/MarlonM001/Motobombas) | Proyecto de catálogo/gestión | CSS |
 
-## 📊 Estadísticas
+## 📸 Galería de proyectos
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MarlonM001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarlonM001&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MarlonM001&theme=tokyonight&hide_border=true" alt="Streak Stats" width="60%"/>
+<table>
+<tr>
+<td width="50%">
+<img src="https://raw.githubusercontent.com/MarlonM001/Lavaautos/main/fotos/fotolavado.png" width="100%"/>
+<p align="center"><a href="https://github.com/MarlonM001/Lavaautos"><b>🚗 Lavaautos</b></a></p>
+</td>
+<td width="50%">
+<img src="https://raw.githubusercontent.com/MarlonM001/Motobombas/main/assets/gallery/SistemaHidroflo1.jpg" width="100%"/>
+<p align="center"><a href="https://github.com/MarlonM001/Motobombas"><b>💧 Motobombas</b></a></p>
+</td>
+</tr>
+</table>
 
 </div>
 
