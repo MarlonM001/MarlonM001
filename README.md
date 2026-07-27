@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="400"/>
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="400"/>
 
 # ¡Hola, soy Marlon! 👋
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=El+c%C3%B3digo+es+mi+herramienta%3B+la+innovaci%C3%B3n%2C+mi+objetivo." alt="Typing SVG" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&animation=fadeIn" width="100%"/>
 
 </div>
 
