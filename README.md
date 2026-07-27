@@ -10,7 +10,14 @@
 
 ## 🚀 Sobre mí
 
-Desarrollador en formación explorando el desarrollo **full-stack** a través de distintos lenguajes, frameworks y proyectos prácticos.
+Actualmente estudiando y practicando desarrollo de software, explorando el mundo **full-stack** a través de distintos lenguajes, frameworks y proyectos prácticos.
+
+- 🌱 Aprendiendo actualmente **Node.js**, **Angular** e **inglés**
+- 👯 Buscando colaborar en proyectos, sobre todo del lado del **backend**
+- 💻 Me apasionan las computadoras y todo lo relacionado con la tecnología
+- 🎧 Fan de la música electrónica
+- 🏍️ 🏊 En mi tiempo libre me gusta salir en moto y nadar
+- 🎯 Mi meta: crear mi propia página web de ventas y lograr independencia económica con ella
 
 ## 🛠️ Tecnologías
 
