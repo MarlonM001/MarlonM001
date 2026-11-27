@@ -158,15 +158,11 @@ const marlon = {
 
 ---
 
-## 🐍 Mi actividad en GitHub
+## 🌃 Mi actividad en 3D
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarlonM001/MarlonM001/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarlonM001/MarlonM001/output/github-snake.svg" />
-  <img alt="Snake comiendo mis contribuciones" src="https://raw.githubusercontent.com/MarlonM001/MarlonM001/output/github-snake.svg" />
-</picture>
+<img alt="Calendario 3D de mis contribuciones" src="https://raw.githubusercontent.com/MarlonM001/MarlonM001/output/profile-night-rainbow.svg" width="100%" />
 
 </div>
 
