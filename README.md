@@ -12,16 +12,12 @@
 
 ## Sobre mí
 
-<img src="assets/foto-perfil.jpg" width="160" align="right" style="margin-left: 20px; border-radius: 8px;"/>
-
 Estudiante de Análisis y Desarrollo de Software del SENA, con experiencia construyendo y desplegando aplicaciones full-stack reales.
 
 - 🏆 **Primer Lugar en la Hackathon Regional Casanare** (Colombia 5.0) con **AgroIA Casanare**, un sistema de agentes de IA para comercialización agrícola, donde desarrollé el backend y la integración de APIs
 - Construyo tiendas de e-commerce completas con **React, Vite, Tailwind CSS y Node.js/Express**, y APIs REST en **NestJS, Django REST Framework, FastAPI y Go**
 - Busco una oportunidad como **desarrollador full-stack junior**, presencial o remota
 - Fuera del código: música electrónica, salir en moto y nadar
-
-<br clear="right"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=40&animation=fadeIn" width="100%"/>
 
