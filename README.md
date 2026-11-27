@@ -158,6 +158,20 @@ const marlon = {
 
 ---
 
+## 🐍 Mi actividad en GitHub
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarlonM001/MarlonM001/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarlonM001/MarlonM001/output/github-snake.svg" />
+  <img alt="Snake comiendo mis contribuciones" src="https://raw.githubusercontent.com/MarlonM001/MarlonM001/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
 <div align="center">
 
 ### 🤝 ¿Trabajamos juntos?
