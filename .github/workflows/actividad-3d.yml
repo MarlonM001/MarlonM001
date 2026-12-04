@@ -35,4 +35,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           git add gallery/actividad-3d.webp
-          git diff --cached --quiet || (git commit -m "Actualizar animación de actividad 3D" && git push)
+          git diff --cached --quiet || (git commit -m "Actualizar animación de actividad 3D" && git pull --rebase origin main && git push)
