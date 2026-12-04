@@ -162,9 +162,7 @@ const marlon = {
 
 <div align="center">
 
-<a href="https://portafolio-marlon-eosin.vercel.app/actividad-3d.html"><img alt="Mis contribuciones de GitHub como una ciudad 3D girando. Clic para explorarla en 3D interactivo" src="gallery/actividad-3d.gif" width="100%" /></a>
-
-<a href="https://portafolio-marlon-eosin.vercel.app/actividad-3d.html"><img src="https://img.shields.io/badge/Explorar_en_3D-gira,_acerca_y_recorre_cada_día-38BDF8?style=for-the-badge&labelColor=0D1117" /></a>
+<img alt="Recorrido animado por mis contribuciones de GitHub del último año: las torres suben semana a semana, se marcan mis mejores días y al final aparece el resumen del año y mis lenguajes" src="gallery/actividad-3d.webp" width="100%" />
 
 </div>
 
