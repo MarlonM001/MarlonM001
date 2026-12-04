@@ -162,7 +162,7 @@ const marlon = {
 
 <div align="center">
 
-<img alt="Recorrido animado por mis contribuciones de GitHub del último año: las torres suben semana a semana, se marcan mis mejores días y al final aparece el resumen del año y mis lenguajes" src="gallery/actividad-3d.webp" width="100%" />
+<a href="#mi-actividad-en-3d"><img alt="Mi calendario de contribuciones de GitHub convertido en el anillo de un planeta: un cohete le da la vuelta y enciende cada semana del año" src="gallery/actividad-3d.webp" width="100%" /></a>
 
 </div>
 
