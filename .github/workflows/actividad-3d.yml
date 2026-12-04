@@ -1,0 +1,38 @@
+name: Actividad 3D
+
+# Regenera cada día la animación 3D de mis contribuciones que aparece en el README.
+on:
+  schedule:
+    - cron: "17 10 * * *"   # 5:17 a. m. hora de Colombia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  animacion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Instalar Playwright y ffmpeg
+        run: |
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y ffmpeg
+
+      - name: Grabar la animación
+        run: |
+          mkdir -p gallery
+          node .github/workflows/actividad-3d.mjs
+
+      - name: Guardar si cambió
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add gallery/actividad-3d.gif
+          git diff --cached --quiet || (git commit -m "Actualizar animación de actividad 3D" && git push)
